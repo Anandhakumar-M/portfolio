@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anandhakumar M | Full-stack developer</title>
+<meta name="description" content="Portfolio of Anandhakumar M, a full-stack developer in Erode, Tamil Nadu, working with Flutter, NestJS, React and Next.js.">
+<style>
+:root{--bg:#120e1a;--card:#1b1627;--line:#322a47;--text:#f5f1fc;--muted:#b4aaca;--orange:#ee6c2d;--on-orange:#1d0d04;--purple:#8d66e0;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 Inter,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2,h3{font-family:"Space Grotesk","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;line-height:1.15;font-weight:600;text-wrap:balance}
+.wrap{width:min(66rem,100% - 2.5rem);margin-inline:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid transparent}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:.75rem 2rem;padding-block:.8rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:600;text-decoration:none}
+.logo span{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(160deg,var(--purple),var(--orange) 75%);color:#160b1d;font-size:.78rem;font-weight:700}
+nav{display:flex;gap:2rem}
+nav a{color:var(--muted);text-decoration:none;font-size:.97rem}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:.75rem 1.6rem;border-radius:99px;border:1px solid var(--line);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--purple)}
+.btn.main{background:var(--orange);border-color:var(--orange);color:var(--on-orange)}
+.btn.main:hover{background:#ff8347}
+header .btn{padding:.6rem 1.25rem;font-size:.95rem}
+.glow{background:radial-gradient(34rem 30rem at 100% 8%,#3a2a66 0,transparent 100%)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;padding-block:clamp(2.5rem,6vw,5rem) clamp(2.5rem,5vw,4rem)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .95rem;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.pill::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--dot,var(--orange))}
+h1{font-size:clamp(2.6rem,5.4vw,4.1rem);letter-spacing:-.025em;margin-top:1.75rem}
+h1 em{font-style:normal;color:var(--orange)}
+.intro{color:var(--muted);font-size:1.12rem;max-width:32rem;margin-top:1.5rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.1rem}
+.portrait{position:relative;width:100%;max-width:24rem;aspect-ratio:1;margin-inline:auto}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,var(--orange),#7a4590 28%,var(--purple) 60%,#c0698a 88%,var(--orange))}
+.ring::before{content:"";position:absolute;inset:.6rem;border-radius:50%;background:var(--bg)}
+.ring::after{content:"";position:absolute;inset:1rem;border-radius:50%;background:#3b2672}
+.face{position:absolute;inset:1.7rem;border-radius:50%;overflow:hidden;border:4px solid #fff;background:#cdb6f2}
+.face img{position:absolute;width:109.3%;height:auto;left:-9.3%;top:-41.9%;max-width:none}
+.tag{position:absolute;color:var(--text);font-weight:600;box-shadow:0 .5rem 1.5rem #0007}
+.t1{left:-7%;top:4%}.t2{left:-13%;bottom:17%;--dot:var(--purple)}.t3{right:-3%;bottom:0}
+@media(prefers-reduced-motion:no-preference){.tag{animation:bob 5s ease-in-out infinite alternate}.t2{animation-delay:-2s}.t3{animation-delay:-3.5s}@keyframes bob{to{transform:translateY(-.6rem)}}}
+section{padding-block:clamp(3rem,6vw,5rem)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);letter-spacing:-.02em;margin-bottom:2rem}
+h3{font-size:1.3rem}
+.about p{font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.5;max-width:50rem;color:var(--muted)}
+.about strong{color:var(--text);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.card{background:linear-gradient(150deg,#282039,#181222 70%);border:1px solid var(--line);border-radius:1.25rem;padding:1.5rem;box-shadow:0 1rem 2rem #0006}
+.does{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.does .card{display:grid;gap:1.25rem;align-content:start;padding:1.9rem 1.75rem}
+.does svg{width:3rem;height:3rem;fill:none;stroke:var(--orange);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.does .soft{stroke:#ffb787}
+.does p{margin-top:.5rem;color:var(--muted)}
+.skills .card{grid-column:span 2}
+.skills .card:nth-child(-n+2){grid-column:span 3}
+.card ul{list-style:none;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.card li{padding:.3rem .8rem;border-radius:99px;background:#2a2240;font-size:.95rem}
+.job{display:grid;grid-template-columns:12rem 1fr;gap:.4rem 2rem;padding-block:2rem;border-top:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.when{color:var(--orange);font-weight:600}
+.org{color:var(--muted);margin-top:.15rem}
+.job ul{padding-left:1.1rem;margin-top:.9rem;max-width:42rem;color:#d9d1e8}
+.job li+li{margin-top:.4rem}
+.job li::marker{color:var(--purple)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.projects .first{grid-column:1/-1;background:linear-gradient(150deg,#3a2a6b,#261b45 70%);border-color:#49378a}
+.projects a{text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:.25em}
+.projects a:hover{color:#ff9a66}
+.projects p{margin-top:.6rem;color:#d9d1e8}
+.projects .tech{color:var(--muted);font-size:.95rem}
+#education .job{padding-block:1.5rem}
+.end{background:var(--card);border-radius:1.75rem;padding:clamp(1.75rem,5vw,4rem);margin-bottom:3rem;background:radial-gradient(30rem 22rem at 100% 0,#45307e 0,transparent 100%),var(--card)}
+.end h2{margin-bottom:.8rem}
+.end p{color:var(--muted);max-width:34rem}
+.mail{display:inline-block;margin-top:1.5rem;font-size:clamp(.8rem,4.2vw,2rem);font-weight:600;overflow-wrap:anywhere;text-decoration-color:var(--orange);text-underline-offset:.25em}
+.links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.75rem}
+@media(max-width:54rem){
+html{scroll-padding-top:8rem}
+header .wrap{flex-wrap:wrap;column-gap:.6rem}
+nav{order:3;width:100%;justify-content:space-between;gap:.35rem}
+nav a{font-size:clamp(.78rem,4vw,.97rem)}
+.hero{grid-template-columns:1fr}
+.portrait{width:80%;max-width:20rem;margin-block:1rem}
+.skills,.projects,.does{grid-template-columns:1fr}
+.does .card{grid-template-columns:2.5rem 1fr;gap:1.1rem;padding:1.5rem}
+.does svg{width:2.5rem;height:2.5rem}
+.skills .card,.skills .card:nth-child(-n+2){grid-column:auto}
+.job{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><span aria-hidden="true">AM</span>Anandhakumar</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <a class="btn main" href="mailto:contact.anandhakumar@gmail.com">Let's talk</a>
+</div></header>
+<main id="top">
+  <div class="glow"><div class="wrap hero">
+    <div>
+      <p class="pill">Working at Corporate Sports Club</p>
+      <h1>I build the whole app, from screen to <em>server</em>.</h1>
+      <p class="intro">I'm Anandhakumar M, a full-stack developer in Erode, Tamil Nadu. I make mobile apps, web apps and the APIs behind them.</p>
+      <div class="actions"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#work">Where I've worked</a></div>
+    </div>
+    <div class="portrait">
+      <div class="ring"></div>
+      <div class="face"><img src="anandhakumar.webp" width="940" height="2000" alt="Anandhakumar M in a crimson shirt"></div>
+      <span class="pill tag t1">Flutter</span><span class="pill tag t2">NestJS</span><span class="pill tag t3">React</span>
+    </div>
+  </div></div>
+
+  <section id="about" class="wrap about">
+    <h2>About</h2>
+    <p>I work on a <strong>sports events platform</strong>, across its backend, admin portal, website and mobile app. Before that I built the backend and Flutter app for an <strong>agriculture platform</strong> with a small team.</p>
+  </section>
+
+  <section id="services" class="wrap">
+    <h2>What I do</h2>
+    <div class="does">
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path class="soft" d="M10.5 4.6h3M9 9h6M9 12h6M9 15h3.5"/><path d="M11 19.3h2"/></svg>
+        <div><h3>Mobile apps</h3><p>Flutter apps with notifications, deep links and health data sync.</p></div></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="2.5"/><path d="M2 8h20"/><path class="soft" d="M5 5.8h.01M7.5 5.8h.01M9 11.5l-2.5 2.6L9 16.7M15 11.5l2.5 2.6-2.5 2.6M13 11l-2 6.2"/></svg>
+        <div><h3>Web apps</h3><p>Websites and admin portals in React and Next.js, with reports and live previews.</p></div></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2.5" width="18" height="5.5" rx="1.8"/><rect x="3" y="9.25" width="18" height="5.5" rx="1.8"/><rect x="3" y="16" width="18" height="5.5" rx="1.8"/><path class="soft" d="M6.5 5.25h.01M6.5 12h.01M6.5 18.75h.01M13 5.25h5M13 12h5M13 18.75h5"/></svg>
+        <div><h3>Backend APIs</h3><p>NestJS services for login, search and file uploads, using MongoDB or MySQL.</p></div></article>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Redux Toolkit</li><li>Ant Design</li></ul></div>
+      <div class="card"><h3>Backend</h3><ul><li>NestJS</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Socket.IO</li></ul></div>
+      <div class="card"><h3>Mobile</h3><ul><li>Flutter</li><li>BLoC</li><li>Hive</li><li>Firebase</li></ul></div>
+      <div class="card"><h3>Data and cloud</h3><ul><li>MongoDB</li><li>MySQL</li><li>Redis</li><li>Google Cloud Storage</li><li>Docker</li></ul></div>
+      <div class="card"><h3>Languages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>Dart</li></ul></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Work</h2>
+    <article class="job"><p class="when">Sep 2025 – Present</p><div><h3>Full-stack Developer</h3><p class="org">Corporate Sports Club</p>
+      <ul>
+        <li>Develop features across a NestJS backend, a Next.js admin portal, a Next.js website and a Flutter app.</li>
+        <li>Built phone and email login with one-time codes, plus account deletion and recovery.</li>
+        <li>Added live scoring and match features for football, cricket and ten-pin bowling.</li>
+        <li>Built admin reports with server-side search, sorting and large exports.</li>
+        <li>Added hourly and daily health data sync to the app and backend.</li>
+      </ul></div></article>
+    <article class="job"><p class="when">Jun 2024 – Aug 2025</p><div><h3>Full-stack Developer</h3><p class="org">AgriConnect (DreamCatcherLabs)</p>
+      <ul>
+        <li>Built much of the NestJS and MongoDB backend, including posts, filters, search and file uploads.</li>
+        <li>Developed Flutter screens for exploring and selling, with notifications and deep links.</li>
+        <li>Set up the React admin dashboard.</li>
+      </ul></div></article>
+    <article class="job"><p class="when">Dec 2023 – Jul 2024</p><div><h3>Backend Developer</h3><p class="org">My Dairy Farm (MoonlightCoders)</p>
+      <ul>
+        <li>Built most of the NestJS and MongoDB backend for farms, animals, milk records and cash entries.</li>
+        <li>Added image uploads to Google Cloud Storage and contributed to the Flutter app.</li>
+      </ul></div></article>
+  </section>
+
+  <section id="education" class="wrap">
+    <h2>Education</h2>
+    <article class="job"><p class="when">May 2023</p><div><h3>B.Sc Computer Science</h3><p class="org">Gobi Arts &amp; Science College (Autonomous), Bharathiar University</p></div></article>
+    <article class="job"><p class="when">March 2020</p><div><h3>HSC</h3><p class="org">St. Ignatius Hr. Sec. School, Budapadi</p></div></article>
+    <article class="job"><p class="when">March 2018</p><div><h3>SSLC</h3><p class="org">Mangalam Hr. Sec. School, Anthiyur</p></div></article>
+  </section>
+
+  <section id="projects" class="wrap">
+    <h2>Personal projects</h2>
+    <div class="projects">
+      <article class="card first"><h3><a href="https://github.com/Anandhakumar-M/hotel-management">Hotel management system</a></h3><p>Room search and booking, with an admin dashboard for users, rooms and revenue.</p><p class="tech">React, Vite, Node.js, Express, JWT</p></article>
+      <article class="card"><h3><a href="https://github.com/Anandhakumar-M/animal-sales-backend">Animal sales API</a></h3><p>A backend for animal sales.</p><p class="tech">NestJS, MongoDB, JWT, Twilio</p></article>
+      <article class="card"><h3><a href="https://github.com/Anandhakumar-M/nest-chat-app">Chat server</a></h3><p>Real-time messaging over WebSockets.</p><p class="tech">NestJS, Socket.IO</p></article>
+      <article class="card"><h3><a href="https://github.com/Anandhakumar-M/offline_flutter_bloc">Offline Flutter app</a></h3><p>A Flutter app that keeps data in local storage.</p><p class="tech">Flutter, BLoC, Hive</p></article>
+      <article class="card"><h3><a href="https://github.com/Anandhakumar-M/flutter_demo_voiceApp">Voice app demo</a></h3><p>A speech-to-text demo for mobile.</p><p class="tech">Flutter, Dio</p></article>
+    </div>
+  </section>
+
+  <div class="wrap"><div id="contact" class="end">
+    <h2>Let's talk</h2>
+    <p>Have a project or a role in mind? Email is the best way to reach me.</p>
+    <a class="mail" href="mailto:contact.anandhakumar@gmail.com">contact.anandhakumar@gmail.com</a>
+    <div class="links"><a class="btn" href="https://github.com/Anandhakumar-M">GitHub: personal</a><a class="btn" href="https://github.com/anandhakumar-m-code">GitHub: work</a></div>
+  </div></div>
+</main>
+</body>
+</html>
